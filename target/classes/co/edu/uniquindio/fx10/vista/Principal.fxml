@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="627.0" prefWidth="930.0" style="-fx-background-color: #000;" stylesheets="@Styles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.fx10.controlador.PrincipalController">
+
+    <children>
+
+        <!-- Título principal -->
+        <Label layoutX="426.0" layoutY="21.0" styleClass="title1" textFill="#181717">
+        </Label>
+
+        <!-- Botón Lista de Productos -->
+        <Button fx:id="btnListaProductos" layoutX="356.0" layoutY="65.0" mnemonicParsing="false" onAction="#onVerLista" prefHeight="42.0" prefWidth="188.0" text="List of products" textFill="#2bc456" />
+
+        <!-- Botón Limpiar Pantalla -->
+        <Button fx:id="btnLimpiar" layoutX="353.0" layoutY="128.0" mnemonicParsing="false" onAction="#onLimpiarPantalla" prefHeight="42.0" prefWidth="188.0" text="Clean screen " />
+
+        <!-- Botón Agregar Producto -->
+        <Button fx:id="btnAgregarProducto" layoutX="356.0" layoutY="187.0" mnemonicParsing="false" onAction="#onCrearProducto" prefHeight="42.0" prefWidth="188.0" text="add product" />
+
+        <!-- Contenedor dinámico -->
+        <AnchorPane fx:id="contentPane" layoutX="50.0" layoutY="259.0" prefHeight="299.0" prefWidth="819.0" style="-fx-background-color: #C7B5B5;" />
+        <Label layoutX="2.0" layoutY="5.0" prefHeight="51.0" prefWidth="879.0" styleClass="title3" text="Dashboard" textFill="#070505">
+         <font>
+            <Font size="34.0" />
+         </font></Label>
+
+    </children>
+</AnchorPane>
